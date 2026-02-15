@@ -1,0 +1,272 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+* a {
+    text-decoration: none;
+    color: white;
+}
+
+
+.page {
+    display: flex;
+    flex-direction: row;
+
+    min-height: 100vh;
+
+}
+
+
+.left {
+    background-color: #000814;
+
+    flex-basis: 60%;
+    overflow: visible;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 30px;
+
+
+}
+
+.left>img {
+    margin-top: 90px;
+    margin-left: 90px;
+    width: 200px;
+}
+
+.image-wrapper {
+    display: flex;
+    justify-content: center;
+}
+
+.content {
+    color: white;
+    font-size: 40px;
+    text-align: center;
+    justify-content: space-between;
+    font-family: 'Roboto', sans-serif;
+
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.reels {
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+
+}
+
+.close {
+    color: rgb(100, 28, 40);
+    font-weight: lighter;
+}
+
+.line {
+    background-color: #667e9e;
+    width: 3px;
+
+}
+
+
+.right {
+    background-color: #0F2A33;
+
+    flex-basis: 40%;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    gap: 10px;
+
+}
+
+.Log h1 {
+    font-size: 50px;
+    font-family: arial;
+    display: flex;
+    margin-bottom: 10px;
+    margin-left: 120px;
+
+}
+
+.rightone {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.rightone input {
+    padding: 40px;
+    width: 80%;
+    background-color: transparent;
+    font-size: 30px;
+    border: solid 1px;
+    border-color: #667e9e;
+    border-radius: 30px;
+    margin: 10px;
+    color: white;
+}
+
+.forget {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.forget .Login {
+    font-size: 30px;
+    font-family: arial;
+    padding: 30px;
+    display: flex;
+    border-radius: 50px;
+    width: 80%;
+    justify-content: center;
+    height: fit-content;
+    border: none;
+    background-color: #0F2A33;
+    background-color: rgb(15, 133, 211);
+    height: fit-content;
+    margin-bottom: 10px;
+}
+
+.forget .password {
+    font-size: 30px;
+    font-family: arial;
+    padding: 40px;
+    display: flex;
+    border-radius: 50px;
+    width: 80%;
+    justify-content: center;
+    height: fit-content;
+    border: none;
+    background-color: #0F2A33;
+    margin-bottom: 60px;
+}
+
+
+.forget .password:hover {
+    background-color: #6c7b81;
+    border: none;
+
+}
+
+.forget .Facebook {
+    font-size: 30px;
+    font-family: arial;
+    padding: 30px;
+    display: flex;
+    background-color: transparent;
+    border-radius: 60px;
+    border: solid 1px;
+    border-color: #667e9e;
+
+    color: white;
+    width: 80%;
+    justify-content: center;
+    height: fit-content;
+    align-items: center;
+    gap: 20px;
+}
+
+.forget .Facebook:hover {
+    background-color: #6c7b81;
+}
+
+.forget .new {
+    font-size: 30px;
+    font-family: arial;
+    padding: 30px;
+    display: flex;
+    background-color: transparent;
+    border-radius: 60px;
+    border-color: rgb(15, 133, 211);
+    color: rgb(15, 133, 211);
+    width: 80%;
+    border: solid 1px;
+
+    justify-content: center;
+    height: fit-content;
+    align-items: center;
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+
+.forget .new:hover {
+    background-color: #6c7b81;
+}
+
+.forget .meta {
+    font-size: 30px;
+    font-family: arial;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.divider {
+    background-color: #667e9e;
+    height: 2px;
+
+
+}
+
+.footer {
+    background-color: #000814;
+    color: rgb(187, 176, 176);
+    font-size: 30px;
+    display: flex;
+    font-family: arial;
+    flex-direction: column;
+    height: 300px;
+}
+
+.footer a {
+    text-decoration: none;
+    color: rgb(187, 176, 176);
+    ;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+
+}
+
+.firstpart ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    padding: 20px;
+}
+
+.firstpart ul li {
+
+    list-style: none;
+}
+
+.Secondpart {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    align-items: center;
+}
+
+.Secondpart select {
+    padding: 5px;
+    font-size: 30px;
+    border: none;
+    background-color: transparent;
+    color: rgb(187, 176, 176);
+    display: flex;
+
+}
